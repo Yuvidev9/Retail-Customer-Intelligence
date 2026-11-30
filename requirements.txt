@@ -1,0 +1,30 @@
+
+# Data manipulation
+numpy
+pandas
+openpyxl
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+scipy
+joblib
+
+# Experiment tracking
+mlflow
+
+# Application development
+streamlit
+fastapi
+uvicorn
+
+# Utilities
+jupyter
+ipykernel
+python-dotenv
+
